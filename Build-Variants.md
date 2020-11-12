@@ -20,23 +20,6 @@ anycubic_mega_zero_bl_zmin | Automatic bed leveling, BLTouch is connected to PIN
 anycubic_mega_zero_bl_zmin_fs | Automatic bed leveling, BLTouch is connected to PIN27 (Servo) and Z min stop. Filament sensor connected to EXT-A2
 anycubic_mega_zero_bl_zmin_sfs | Automatic bed leveling, BLTouch is connected to PIN27 (Servo) and Z min stop. BigTreeTech Smart Filament Sensor connected to EXT-A2
 
-## BigTreeTech SKR mini MZ 1.0 or SKR mini E3 2.0 (STM32F103RCT6 based)
-
-### Common settings
- - Standard STM32 Library
- - Full set of LCD menus
-
-### Build variants
-
-Variant | Comments
-------- | --------
-anycubic_mega_zero_btt                  |   SKR mini E3/MZ, Manual Mesh Bed Leveling
-anycubic_mega_zero_btt_bl               |   SKR mini E3/MZ, Automatic bed leveling, BLTouch is connected to PROBE port
-anycubic_mega_zero_btt_bl_zmin          |   SKR mini E3/MZ, Automatic bed leveling, BLTouch is connected to PROBE port and Z min stop
-anycubic_mega_zero_btt_bed              |   SKR mini E3/MZ, Heated Bed, Manual Mesh Med Leveling
-anycubic_mega_zero_btt_bed_bl           |   SKR mini E3/MZ, Heated Bed, Automatic bed leveling, BLTouch is connected to PROBE port
-anycubic_mega_zero_btt_bed_bl_zmin      |   SKR mini E3/MZ, Heated Bed, Automatic bed leveling, BLTouch is connected to PROBE port and Z min stop
-
 ## BigTreeTech SKR mini MZ 1.0 or SKR mini E3 2.0 (STM32F103RCT6 based) with Nanolib
 
 ### Common settings
@@ -62,3 +45,22 @@ anycubic_mega_zero_btt_nano_bl_zmin      | Automatic bed leveling, BLTouch is co
 anycubic_mega_zero_btt_nano_bed          | Heated Bed, Manual Mesh Med Leveling
 anycubic_mega_zero_btt_nano_bed_bl       | Heated Bed, Automatic bed leveling, BLTouch is connected to PROBE port
 anycubic_mega_zero_btt_nano_bed_bl_zmin  | Heated Bed, Automatic bed leveling, BLTouch is connected to PROBE port and Z min stop
+
+
+## BigTreeTech SKR mini MZ 1.0 or SKR mini E3 2.0 (STM32F103RCT6 based)
+
+### Common settings
+ - Standard STM32 Library does not allow to enable many features due to flash size constrains.
+ - Full set of LCD menus
+
+### Build variants
+
+Variant | Comments
+------- | --------
+anycubic_mega_zero_btt                  |   SKR mini E3/MZ, Manual Mesh Bed Leveling
+anycubic_mega_zero_btt_bl               |   SKR mini E3/MZ, Automatic bed leveling, BLTouch is connected to PROBE port
+anycubic_mega_zero_btt_bl_zmin          |   SKR mini E3/MZ, Automatic bed leveling, BLTouch is connected to PROBE port and Z min stop
+anycubic_mega_zero_btt_bed              |   SKR mini E3/MZ, Heated Bed, Manual Mesh Med Leveling
+anycubic_mega_zero_btt_bed_bl           |   SKR mini E3/MZ, Heated Bed, Automatic bed leveling, BLTouch is connected to PROBE port
+anycubic_mega_zero_btt_bed_bl_zmin      |   SKR mini E3/MZ, Heated Bed, Automatic bed leveling, BLTouch is connected to PROBE port and Z min stop
+
