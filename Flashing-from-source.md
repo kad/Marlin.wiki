@@ -10,4 +10,4 @@
    ``` 
   
    Notes: 
-    - Replace `anycubic_mega_zero_mbl` with desired [build variant](Build Variants)
+    - Replace `anycubic_mega_zero_mbl` with desired [build variant](Build-Variants)
