@@ -20,9 +20,9 @@
   - Most recommended way: [Build and install from sources](Flashing-from-source)
   - Simplest way: [use OctoPrint Firwmare Update plugin](Flashing:-OctoPrint) if you are using OctoPrint.
   - Flashing binary firmware:
-    - [Using Linux](Flashing:-Linux)
-    - [Using MacOS X](Flashing:-MacOS)
-    - [Using Windows](Flashing:-Windows)
+    - [Using Linux](Flashing%3A-Linux)
+    - [Using MacOS X](Flashing%3A-MacOS)
+    - [Using Windows](Flashing%3A-Windows)
 
 ### BTT SKR mini MZ and E3 boards, via microSD card
 
