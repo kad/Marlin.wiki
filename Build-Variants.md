@@ -28,6 +28,7 @@ anycubic_mega_zero_bl_zmin_sfs | Automatic bed leveling, BLTouch is connected to
  - Additional flash space allowed to enable more features:
    - Advanced pause function (including park head function)
    - Filament load/unload
+   - NeoPixel support (max 16 leds)
    - Tramming assist
    - PID tuning menus
    - Power failure Detect with BTT UPS module
