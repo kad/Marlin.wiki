@@ -1,20 +1,25 @@
 # Custom Marlin firmware for Anycubic Mega Zero
 
+## Supported Hardware
+  - Stock Anycubic Mega Zero motherboard (melzi clone, ATmega1284p based)
+  - BigTreeTech SKR mini MZ 1.0
+  - BigTreeTech SKR mini E3 V2.0
 
-## PlatformIO build environments
+## Supported features
+  - Manual and automatic bed leveling
+  - Simple and Smart Filament sensors
+  - Only in SKR nano build variants:
+    - BTT UPS module
+    - BTT Relay Module v1.2
 
-Environment | Board | Heated bed | Bed Leveling | Slim menus | Comments
------------ | ----- | ---------- | ------------ | ---------- | --------
-anycubic_mega_zero_mbl | Anycubic | N/A | Manual Mesh Bed Leveling | slim | Highly recommended configuration for stock board 
-anycubic_mega_zero | Anycubic | N/A | None | slim | Simple menus, minimal base configuration
-anycubic_mega_zero_bl_zmin | Anycubic | N/A | Automatic, BLTouch: PIN27 (Servo) and Z min stop | slim |
-anycubic_mega_zero_bl_a2 | Anycubic | N/A | Automatic, BLTouch: PIN27 (Servo) and EXT-A2 | slim |
-anycubic_mega_zero_btt | BTT SKR mini E3 or MZ | No | Manual Mesh Bed Leveling | full |
-anycubic_mega_zero_btt_bl | BTT SKR mini E3 or MZ  | No | Automatic, BLTouch: PROBE port | full |
-anycubic_mega_zero_btt_bl_zmin | BTT SKR mini E3 or MZ  | No | Automatic, BLTouch: PROBE port and Z min stop | full |
-anycubic_mega_zero_btt_bed | BTT SKR mini E3 or MZ | Yes | Manual Mesh Med Leveling | full |
-anycubic_mega_zero_btt_bed_bl | BTT SKR mini E3 or MZ  | Yes | Automatic, BLTouch: PROBE port | full |
-anycubic_mega_zero_btt_bed_bl_zmin | BTT SKR mini E3 or MZ  | Yes | Automatic, BLTouch: PROBE port and Z min stop | full |
+  Note: see [build variants](Build-Variants) for details
 
+## Installing firmware
 
-
+### Stock motherboard, required USB connection for flashing new firmware
+  - Most recommended way: [Build and install from sources](Flashing-from-source)
+  - Simplest way: [use OctoPrint Firwmare Update plugin](Flashing:-OctoPrint) if you are using OctoPrint.
+  - Flashing binary firmware:
+    - [Using Linux](Flashing:-Linux)
+    - [Using MacOS X](Flashing:-MacOS)
+    - [Using Windows](Flashing:-Windows)
