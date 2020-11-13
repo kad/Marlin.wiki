@@ -1,7 +1,20 @@
  - Install avrdude in your Linux distribution. 
-   - Debian/Ubuntu/Raspbian: `apt install avrdude`
-   - Fedora/CentOS: `dnf install avrdude` or `yum install avrdude`
-   - OpenSUSE: `zypper in avrdude`   
+   - Debian/Ubuntu/Raspbian:
+     ```shell
+     apt install avrdude
+     ```
+   - Fedora/CentOS:
+     ```shell
+     dnf install avrdude
+     ```
+     or
+     ```shell
+     yum install avrdude
+     ```
+   - OpenSUSE:
+     ```
+     zypper in avrdude
+     ```   
  - Using avrdude:
     ```
     avrdude -v -p atmega1284p -c arduino -b 115200 -D -P /dev/ttyUSBx -U flash:w:Anycubic-Mega-Zero-firmware.hex:i
