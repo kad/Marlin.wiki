@@ -1,7 +1,7 @@
 # Custom Marlin firmware for Anycubic Mega Zero
 
 ## Supported Hardware
-  - Stock Anycubic Mega Zero motherboard (melzi clone, ATmega1284p based)
+  - Stock Anycubic Mega Zero motherboard (Melzi clone, ATmega1284p based)
   - BigTreeTech SKR mini MZ V1.0
   - BigTreeTech SKR mini E3 V2.0
 
@@ -28,10 +28,10 @@
 
   - Pre-built Binary
     - Download to microSD card from release page according to your needed feature set.
-      Example: `anycubic_mega_zero_btt_bed_bl_zmin-firmware.bin`
+      - Example: `anycubic_mega_zero_btt_bed_bl_zmin-firmware.bin`
   - Build from source
     - Compiled binary located in `.pio/build/anycubic_mega_zero_btt_xxx/anycubic_mega_zero_btt_xxx-firmware.bin`
   - Copy firmware file to microSD card
-  - Rename file on microSD card to firmware.bin
+  - Rename file on microSD card to `firmware.bin`
   - Power cycle your printer with microSD card inserted
   - Firmware will be updated and printer will reboot
