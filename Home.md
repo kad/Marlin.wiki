@@ -2,7 +2,7 @@
 
 ## Supported Hardware
   - Stock Anycubic Mega Zero motherboard (melzi clone, ATmega1284p based)
-  - BigTreeTech SKR mini MZ 1.0
+  - BigTreeTech SKR mini MZ V1.0
   - BigTreeTech SKR mini E3 V2.0
 
 ## Supported features
