@@ -1,5 +1,5 @@
  - Install avrdude in your Linux distribution. 
-   - Debian/Ubuntu: `apt install avrdude`
+   - Debian/Ubuntu/Raspbian: `apt install avrdude`
    - Fedora/CentOS: `dnf install avrdude` or `yum install avrdude`
    - OpenSUSE: `zypper in avrdude`   
  - Using avrdude:
