@@ -3,7 +3,7 @@ Starting from [release v2.0.7.2-kad2-unified](https://github.com/kad/Marlin/tree
 
 # Currently supported build variants
 
-## Stock Anycubic Mega Zero board (Melzi clone, ATmega1284p based)
+## Anycubic Mega Zero stock board (Melzi clone, ATmega1284p based)
 
 ### Common settings
  - Slim menus
