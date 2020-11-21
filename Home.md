@@ -16,7 +16,7 @@
 
 ## Installing firmware
 
-### Stock motherboard, required USB connection for flashing new firmware
+### Stock motherboard, requires USB connection for flashing new firmware
   - Most recommended way: [Build and install from sources](Flashing-from-source)
   - Simplest way: [use OctoPrint Firwmare Update plugin](Flashing:-OctoPrint) if you are using OctoPrint.
   - Flashing binary firmware:
