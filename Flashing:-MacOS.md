@@ -1,4 +1,4 @@
- - Install USB-Serial drivers for your printer, if needed.
+ - Recent versions of MacOS X already include needed CH340 USB Serial drivers. If for some reason you MacOS X version doesn't have those, you will need to install CH340 USB Serial drivers.
    - [CH340 MacOS X vendor driver available from here](http://www.wch-ic.com/downloads/CH341SER_MAC_ZIP.html)
  - Install avrdude:
    ```
