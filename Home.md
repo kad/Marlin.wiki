@@ -24,7 +24,7 @@
     - [MacOS X](Flashing%3A-MacOS)
     - [Windows](Flashing%3A-Windows)
 
-### BTT SKR mini MZ and E3 boards, via microSD card
+### BTT SKR mini MZ and BTT SKR mini E3 V2.0 boards, via microSD card
 
   - Pre-built Binary
     - Download to microSD card from release page according to your needed feature set.
