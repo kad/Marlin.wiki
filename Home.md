@@ -18,7 +18,7 @@
 
 ### Stock motherboard, requires USB connection for flashing new firmware
   - Most recommended way: [Build and install from sources](Flashing-from-source)
-  - Simplest way: [use OctoPrint Firwmare Update plugin](Flashing:-OctoPrint) if you are using OctoPrint.
+  - Simplest way: [use OctoPrint Firwmare Update plugin](Flashing%3A-OctoPrint) if you are using OctoPrint.
   - Flashing binary firmware:
     - [Linux](Flashing%3A-Linux)
     - [MacOS X](Flashing%3A-MacOS)
