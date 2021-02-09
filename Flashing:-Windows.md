@@ -10,3 +10,6 @@
     Notes: 
       - Replace `COMx` with your actual COM port where printer is attached
       - Replace `Anycubic-Mega-Zero-firmware.hex` if you have different firmware filename
+
+
+TODO: Add screenshots/example of using [avrdudess](https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)
