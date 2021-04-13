@@ -60,6 +60,7 @@ Most common approach on Melzi clone boards is to use Beeper pin (`pin 27` expose
 ## Inductive Sensors (PINDA v2)
 
   - TODO
+  - [Trianglelab PINDA v2](https://s.click.aliexpress.com/e/_9f8zk3)
 
 ## Allen Key Probe
 
