@@ -20,13 +20,25 @@ Stock Melzi clone board has available extension port EXT-A2, thus enables few co
 
 1. PIN27 for servo + EXT-A2 for sensor
 
-   Wiring example: ![pin27+a2](images/melzi-bltouch-pin27-a2.jpeg)
+   Requires [PIN27 adapter board](https://s.click.aliexpress.com/e/_9jikzt)
+
+   Wiring example:
+
+   ![pin27+a2](images/melzi-bltouch-pin27-a2.jpeg)
+
 1. PIN27 for servo + Zmin for sernsor
 
+   Requires [PIN27 adapter board](https://s.click.aliexpress.com/e/_9jikzt)
+
    Wiring example ![pin27+zmin](images/melzi-bltouch-pin27-zmin.jpeg)
+
 1. EXT-A2 for servo + Zmin for sensor
 
-   Wiring example ![a2+zmin](images/melz-bltouch-a2-zmin.jpeg)
+   Wiring example:
+
+   ![a2+zmin](images/melz-bltouch-a2-zmin.jpeg)
+
+To use PIN27 (beeper pin) for controlling servo, you will need to buy PIN27 adapter board. There are several ones available on Amazon or AliExpress. I'm using [this one](https://s.click.aliexpress.com/e/_9jikzt)
 
 ### BTT SKR mini MZ/E3
 ### BTT SKR E3 Turbo
