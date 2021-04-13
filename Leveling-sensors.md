@@ -2,7 +2,29 @@
 
 ## BLTouch (and clones)
 
+### General information
+
+BLTouch usually have 5 wires connection. 3 pin and 2 pin. Wire colors might differ, so re-check color meanings on your BLTouch documentation before connecting to board.
+
+- 3 pin connector
+  - Brown -- ground
+  - Red -- Vcc or 5V, power for servo
+  - Yellow -- Servo controlling signal
+- 2 pin connector
+  - Black -- ground
+  - White -- sensor signal
+
 ### Melzi (stock board)
+
+Stock Melzi clone board has available extension port EXT-A2, thus enables few connection options for BLTouch:
+
+1. PIN27 for servo + EXT-A2 for sensor
+   Wiring example: !(melzi-bltouch-pin27-a2.jpeg)
+1. PIN27 for servo + Zmin for sernsor
+   Wiring example !(images/melzi-bltouch-pin27-zmin.jpeg)
+1. EXT-A2 for servo + Zmin for sensor
+   Wiring example !(images/melz-bltouch-a2-zmin.jpeg)
+
 ### BTT SKR mini MZ/E3
 ### BTT SKR E3 Turbo
 
