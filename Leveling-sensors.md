@@ -19,11 +19,11 @@ BLTouch usually have 5 wires connection. 3 pin and 2 pin. Wire colors might diff
 Stock Melzi clone board has available extension port EXT-A2, thus enables few connection options for BLTouch:
 
 1. PIN27 for servo + EXT-A2 for sensor
-   Wiring example: !(melzi-bltouch-pin27-a2.jpeg)
+   Wiring example: ![pin27+a2](images/melzi-bltouch-pin27-a2.jpeg)
 1. PIN27 for servo + Zmin for sernsor
-   Wiring example !(images/melzi-bltouch-pin27-zmin.jpeg)
+   Wiring example ![pin27+zmin](images/melzi-bltouch-pin27-zmin.jpeg)
 1. EXT-A2 for servo + Zmin for sensor
-   Wiring example !(images/melz-bltouch-a2-zmin.jpeg)
+   Wiring example ![a2+zmin](images/melz-bltouch-a2-zmin.jpeg)
 
 ### BTT SKR mini MZ/E3
 ### BTT SKR E3 Turbo
