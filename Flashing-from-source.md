@@ -3,15 +3,15 @@
  - Download and unpack to some directory [release source archive](https://github.com/kad/Marlin/releases)
  - To compile binary firmware file from source:
    ```
-   pio run -e anycubic_mega_zero_mbl
+   pio run -e anycubic_mega_zero_melzi
    ```
  - To flash compiled binary to the printer (only for stock motherboard): 
    ```
-   pio run -e anycubic_mega_zero_mbl -t upload
+   pio run -e anycubic_mega_zero_melzi_ -t upload
    ``` 
   
    Notes: 
-    - Replace `anycubic_mega_zero_mbl` with desired [build variant](Build-Variants)
+    - Replace `anycubic_mega_zero_melzi` with desired [build variant](Build-Variants)
 
 ## VS Code + PlatformIO
  - Check official [Marlin documentation](https://marlinfw.org/docs/basics/install_platformio_vscode.html) for installing VSCode and PlatformIO plugin.
