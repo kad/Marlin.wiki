@@ -1,4 +1,9 @@
-# Custom Marlin firmware for Anycubic Mega Zero
+# Custom Marlin firmware for Anycubic Mega Zero series
+
+## Compatible printers
+
+  - Anycubic Mega Zero
+  - Anycubic Mega Zero V2.0 -- Only in Marlin bugfix-2.0.x branch now. Not compatible with 2.0.7.2.
 
 ## Supported Hardware
   - Stock Anycubic Mega Zero motherboard (Melzi clone, ATmega1284p based)
