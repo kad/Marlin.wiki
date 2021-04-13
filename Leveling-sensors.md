@@ -14,9 +14,15 @@ BLTouch usually have 5 wires connection. 3 pin and 2 pin. Wire colors might diff
   - Black -- ground
   - White -- sensor signal
 
+### Tested sensors
+
+- Original [Antlabs BLTouch v3.1](https://www.antclabs.com/bltouch-v3) -- some sets are sold with wires that are using dupon 3 pin and xh2.54 2 pin connectors. Those extension cables can have different colors (e.g. using blue wire instead of brown) and have different polarity on 2 pin xh2.54 connector. Double check wire color and meaning while connecting it. Incorrect wiring potentially can damage board or sensor.
+- [Fysetc clone](https://s.click.aliexpress.com/e/_9uRjRZ) -- best extension cables with dupont connectors on the end.
+- [Trianglelab/dforce "3DTouch" clone](https://s.click.aliexpress.com/e/_9R3EwT) -- slightly worse extension cables with male-to-male pin header to connect them.
+
 ### Melzi (stock board)
 
-Stock Melzi clone board has available extension port EXT-A2, thus enables few connection options for BLTouch:
+Most common approach on Melzi clone boards is to use Beeper pin (`pin 27` exposed on LCD connector) for controlling servo and Zmin for sensor input. To use PIN27 (beeper pin) for controlling servo, you will need to buy PIN27 adapter board. There are several ones available on Amazon or AliExpress. I'm using [this one](https://s.click.aliexpress.com/e/_9jikzt). However, Anycubic's stock Melzi clone board has available extension port EXT-A2, thus enables few additional connection options for BLTouch.
 
 1. PIN27 for servo + EXT-A2 for sensor
 
@@ -30,7 +36,9 @@ Stock Melzi clone board has available extension port EXT-A2, thus enables few co
 
    Requires [PIN27 adapter board](https://s.click.aliexpress.com/e/_9jikzt)
 
-   Wiring example ![pin27+zmin](images/melzi-bltouch-pin27-zmin.jpeg)
+   Wiring example:
+
+   ![pin27+zmin](images/melzi-bltouch-pin27-zmin.jpeg)
 
 1. EXT-A2 for servo + Zmin for sensor
 
@@ -38,7 +46,6 @@ Stock Melzi clone board has available extension port EXT-A2, thus enables few co
 
    ![a2+zmin](images/melz-bltouch-a2-zmin.jpeg)
 
-To use PIN27 (beeper pin) for controlling servo, you will need to buy PIN27 adapter board. There are several ones available on Amazon or AliExpress. I'm using [this one](https://s.click.aliexpress.com/e/_9jikzt)
 
 ### BTT SKR mini MZ/E3
 ### BTT SKR E3 Turbo
