@@ -68,6 +68,7 @@ Most common approach on Melzi clone boards is to use Beeper pin (`pin 27` expose
 
   - TODO
   - [Trianglelab PINDA v2](https://s.click.aliexpress.com/e/_9f8zk3)
+  - Firmware IDs: `amz_melzi_pinda_a2`, `amz2_melzi_pinda_a2`
 
 ## Allen Key Probe
 
