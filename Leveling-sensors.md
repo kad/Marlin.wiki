@@ -28,6 +28,8 @@ Most common approach on Melzi clone boards is to use Beeper pin (`pin 27` expose
 
    Requires [PIN27 adapter board](https://s.click.aliexpress.com/e/_9jikzt)
 
+   Firmware IDs: `amz_melzi_bl_a2`, `amz2_melzi_bl_a2`
+
    Wiring example:
 
    ![pin27+a2](images/melzi-bltouch-pin27-a2.jpeg)
@@ -36,11 +38,15 @@ Most common approach on Melzi clone boards is to use Beeper pin (`pin 27` expose
 
    Requires [PIN27 adapter board](https://s.click.aliexpress.com/e/_9jikzt)
 
+   Firmware IDs: `amz_melzi_bl_zmin`, `amz2_melzi_bl_zmin`
+
    Wiring example:
 
    ![pin27+zmin](images/melzi-bltouch-pin27-zmin.jpeg)
 
 1. EXT-A2 for servo + Zmin for sensor
+
+   Firmware IDs: `amz_melzi_bl_a2_zmin`, `amz2_melzi_bl_a2_zmin`
 
    Wiring example:
 
@@ -64,9 +70,11 @@ Most common approach on Melzi clone boards is to use Beeper pin (`pin 27` expose
 
 ## Allen Key Probe
 
+  - Firmware IDs: `amz_melzi_akp_a2`, `amz_melzi_akp_zmin`, `amz2_melzi_akp_a2`, `amz2_melzi_akp_zmin`
   - [Anycubic Mega Zero Allen Key Probe](https://www.thingiverse.com/thing:4574066)
   - [Ken Sanislo](https://www.thingiverse.com/ksanislo)
     - [Details with example of wiring](https://www.thingiverse.com/make:916775)
     - [Demo](https://www.youtube.com/watch?v=Bhk3W916WUE)
+
 
 # Calibration and usage
