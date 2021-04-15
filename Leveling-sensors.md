@@ -62,6 +62,7 @@ Most common approach on Melzi clone boards is to use Beeper pin (`pin 27` expose
   - Wiring is similar to BLTouch, with few differences:
     - Pull-up is not enabled for optical endstop, thus check if your endstop has 3 wires and will require Vcc connected as well 
     - Configure servo angles based on your setup using [Marlin M281 G-code](https://marlinfw.org/docs/gcode/M281.html)
+  - Firmware IDs: `amz_melzi_bfpt_a2_zmin`, `amz2_melzi_bfpt_a2_zmin`
 
 ## Inductive Sensors (PINDA v2)
 
