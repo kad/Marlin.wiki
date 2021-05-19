@@ -3,19 +3,22 @@
 ## Compatible printers
 
   - Anycubic Mega Zero
-  - Anycubic Mega Zero V2.0 -- Only in Marlin bugfix-2.0.x branch now. Not compatible with 2.0.7.2.
+  - Anycubic Mega Zero V2.0
 
 ## Supported Hardware
   - Stock Anycubic Mega Zero motherboard (Melzi clone, ATmega1284p based)
   - BigTreeTech SKR mini MZ V1.0
   - BigTreeTech SKR mini E3 V2.0
+  - BigTreeTech SKR E3 Turbo
 
 ## Supported features
   - Manual and automatic bed leveling
   - Simple and Smart Filament sensors
-  - Only in SKR nano build variants:
+  - Variety of [leveling sensors](Leveling-sensors)
+  - Only in SKR build variants:
     - BTT UPS module
     - BTT Relay Module v1.2
+
 
   Note: see [build variants](Build-Variants) for details
 
@@ -29,7 +32,7 @@
     - [MacOS X](Flashing%3A-MacOS)
     - [Windows](Flashing%3A-Windows)
 
-### BTT SKR mini MZ and BTT SKR mini E3 V2.0 boards, via microSD card
+### BTT SKR mini MZ and BTT SKR mini E3 V2.0, BTT SKR E3 Turbo boards, via microSD card
 
   - Pre-built Binary
     - Download to microSD card from release page according to your needed feature set.
