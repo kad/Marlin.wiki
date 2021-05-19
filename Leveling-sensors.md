@@ -55,15 +55,17 @@ Most common approach on Melzi clone boards is to use Beeper pin (`pin 27` expose
 
 ### BTT SKR mini MZ/E3
 
-  Wiring color/meaning:
+Wiring color/meaning:
 
-  - Brown -- ground
-  - Red -- Vcc/5V, power for servo
-  - Yellow -- Servo controlling signal
-  - Black -- ground
-  - White -- sensor signal
+- Brown -- ground
+- Red -- Vcc/5V, power for servo
+- Yellow -- Servo controlling signal
+- Black -- ground
+- White -- sensor signal
 
-1. Dedicated BLTouch port. The best way to connect BLTouch to BTT SKR mini MZ is to use dedicated 5 pin BLTouch header. 
+1. Dedicated BLTouch port.
+
+   The best way to connect BLTouch to BTT SKR mini MZ is to use dedicated 5 pin BLTouch header. 
 
    Firmware IDs: `amz_btt_mini_bl`, `amz2_btt_mini_bl`
 
@@ -78,6 +80,22 @@ Most common approach on Melzi clone boards is to use Beeper pin (`pin 27` expose
    TODO: add image example.
 
 ### BTT SKR E3 Turbo
+
+1. Dedicated BLTouch port.
+
+   The best way to connect BLTouch to BTT SKR E3 Turbo is to use dedicated 5 pin BLTouch header. 
+
+   Firmware IDs: `amz_btt_e3turbo_bl`, `amz2_btt_e3turbo_bl`
+
+   TODO: add image example.
+
+1. BLTouch port + Zmin
+
+   Some BLTouch variants are sold with pre-crimped 2 pin XH2.54 connector which is easy to use in with Zmin socket. Please double check polarity on this connector (GND/Signal) if you decide to use Zmin variant.
+
+   Firmware IDs: `amz_btt_e3turbo_bl_zmin`, `amz2_btt_e3turbo_bl_zmin`
+
+   TODO: add image example.
 
 ## BFPTouch
 
