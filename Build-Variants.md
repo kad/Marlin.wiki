@@ -1,33 +1,57 @@
 # Note
-Starting from [release v2.0.7.2-kad2-unified](https://github.com/kad/Marlin/tree/v2.0.7.2-kad2-unified) the platformio.ini contains multiple build targets that automatically customize firmware configuration based on desired set of features.
+Source code in this repository contains in the `platformio.ini` multiple build targets that automatically customize firmware configuration based on desired set of features.
 
-# Currently supported build variants
+# Naming schema
+
+Both PlatformIO build target names and resulting binary filenames follows pattern:
+- Build targets: `<printer version>_<board>_<features (optional, might be missing)>`
+- Binary filenames for stock board: `<printer version>_<board>_<features (optional, might be missing)>-<version>-firmware.hex`
+- Binary filenames for BTT boards: `<printer version>_<board>_<features (optional, might be missing)>-<version>-firmware.bin`
+
+## Printer versions
+Build Variant | Binary Filename | Comments
+------------- | --------------- | --------
+anycubic_mega_zero | amz | Anycubic Mega Zero V1, 12V power supply
+anycubic_mega_zero2 | amz2 | Anycubic Mega Zero V2, 24V power supply, heated bed
+
+
+## Boards
+Board | Comments
+----- | --------
+melzi | original Anycubic board that comes in printer from factory.
+btt_mini | BigTreeTech SKR mini MZ 1.0 or SKR mini E3 V2.0, new STM32 Hardware Adaptation Library (HAL).
+btt_mini_maple | BigTreeTech SKR mini MZ 1.0 or SKR mini E3 V2.0, builds are using older (pre-2.0.9) STM32F1 HAL.
+btt_e3turbo | BigTreeTech SKR E3 Turbo
+btt_minie3v3 | BigTreeTech SKR mini E3 V3.0
+
+## Features
+Feature | Description
+------- | -----------
+bed | Heated bed (for MegaZero 1, enabled by default in MegaZero 2 builds)
+bl | Automatic leveling sensors: BLTouch. See [Leveling Sensors wiki page](https://github.com/kad/Marlin/wiki/Leveling-sensors)
+bfpt | Automatic leveling sensors: BFPTouch (DIY). See [Leveling Sensors wiki page](https://github.com/kad/Marlin/wiki/Leveling-sensors)
+pinda | Automatic leveling sensors: PINDA (inductive). See [Leveling Sensors wiki page](https://github.com/kad/Marlin/wiki/Leveling-sensors)
+akp | Automatic leveling sensors: AKP (DYI). See [Leveling Sensors wiki page](https://github.com/kad/Marlin/wiki/Leveling-sensors)
+zmin | Variant for connecting automatic leveling sensors that replaces Z endstop. See [Leveling Sensors wiki page](https://github.com/kad/Marlin/wiki/Leveling-sensors)
+fs | Simple filament sensor
+sfs | BTT Smart Filament Sensor (motion)
+e0fan | Secondary controlled fan can be used for automatic hotend heating (on BTT SKR mini MZ or E3 Turbo boards)
+2e | Dual extrusion on BTT SKR E3 Turbo board: 2 extruders
+2to1 | Dual extrusion on BTT SKR E3 Turbo board: 2-to-1 (non-mixing)
+2mix | Dual extrusion on BTT SKR E3 Turbo board: 2-to-1 (mixing)
+
+
+# Details on supported build variants
 
 ## Anycubic Mega Zero stock board (Melzi clone, ATmega1284p based)
 
 ### Common settings
  - Slim menus
+ - Manual Mesh Bed Leveling (if no sensors used)
 
-### Build variants
-
-Variant | Comments
-------- | --------
-anycubic_mega_zero | Simple menus, no advanced bed leveling
-anycubic_mega_zero_mbl | **Highly recommended configuration**. Manual Mesh Bed Leveling
-anycubic_mega_zero_bl_a2 | Automatic bed leveling, BLTouch is connected to PIN27 (Servo) and EXT-A2
-anycubic_mega_zero_bl_zmin | Automatic bed leveling, BLTouch is connected to PIN27 (Servo) and Z min stop
-anycubic_mega_zero_bl_zmin_fs | Automatic bed leveling, BLTouch is connected to PIN27 (Servo) and Z min stop. Filament sensor connected to EXT-A2
-anycubic_mega_zero_bl_zmin_sfs | Automatic bed leveling, BLTouch is connected to PIN27 (Servo) and Z min stop. BigTreeTech Smart Filament Sensor connected to EXT-A2
-anycubic_mega_zero_bed | Same as anycubic_mega_zero, with heated bed
-anycubic_mega_zero_bed_mbl | Same as anycubic_mega_zero_mbl, with heated bed
-anycubic_mega_zero_bed_bl_a2 | Same as anycubic_mega_zero_bl_a2, with heated bed
-anycubic_mega_zero_bed_bl_zmin | Same as anycubic_mega_zero_bl_zmin, with heated bed
-
-
-## BigTreeTech SKR mini MZ 1.0 or SKR mini E3 2.0 (STM32F103RCT6 based) with Nanolib
+## BigTreeTech SKR mini MZ 1.0 or SKR mini E3 2.0 (STM32F103RCT6 based)
 
 ### Common settings
- - Nano STM32 Library for reducing firmware size
  - Full set of LCD menus
  - Additional flash space allowed to enable more features:
    - Advanced pause function (including park head function)
@@ -40,33 +64,34 @@ anycubic_mega_zero_bed_bl_zmin | Same as anycubic_mega_zero_bl_zmin, with heated
    - BTT Smart Filament Sensor supported (disabled by default)
 
 
-### Build variants
-
-Variant | Comments
-------- | --------
-anycubic_mega_zero_btt_nano              | Manual Mesh Bed Leveling
-anycubic_mega_zero_btt_nano_bl           | Automatic bed leveling, BLTouch is connected to PROBE port
-anycubic_mega_zero_btt_nano_bl_zmin      | Automatic bed leveling, BLTouch is connected to PROBE port and Z min stop
-anycubic_mega_zero_btt_nano_bl_e0fan     | Same as anycubic_mega_zero_btt_nano_bl, but FAN1 is automatic extruder fan
-anycubic_mega_zero_btt_nano_bed          | Heated Bed, Manual Mesh Med Leveling
-anycubic_mega_zero_btt_nano_bed_bl       | Heated Bed, Automatic bed leveling, BLTouch is connected to PROBE port
-anycubic_mega_zero_btt_nano_bed_bl_zmin  | Heated Bed, Automatic bed leveling, BLTouch is connected to PROBE port and Z min stop
-
-
-## BigTreeTech SKR mini MZ 1.0 or SKR mini E3 2.0 (STM32F103RCT6 based)
+## BigTreeTech SKR mini E3 3.0 (STM32G0B1RET based)
 
 ### Common settings
- - Standard STM32 Library does not allow to enable many features due to flash size constrains.
  - Full set of LCD menus
+ - Additional flash space allowed to enable more features:
+   - Advanced pause function (including park head function)
+   - Filament load/unload
+   - NeoPixel support (max 16 leds)
+   - Tramming assist
+   - PID tuning menus
+   - Power failure Detect with BTT UPS module
+   - Controlling state of PSU with BTT Relay Module V1.2
+   - BTT Smart Filament Sensor supported (disabled by default)
 
-### Build variants
+## BigTreeTech SKR E3 Turbo (LPC1769 based)
 
-Variant | Comments
-------- | --------
-anycubic_mega_zero_btt                  |   SKR mini E3/MZ, Manual Mesh Bed Leveling
-anycubic_mega_zero_btt_bl               |   SKR mini E3/MZ, Automatic bed leveling, BLTouch is connected to PROBE port
-anycubic_mega_zero_btt_bl_zmin          |   SKR mini E3/MZ, Automatic bed leveling, BLTouch is connected to PROBE port and Z min stop
-anycubic_mega_zero_btt_bed              |   SKR mini E3/MZ, Heated Bed, Manual Mesh Med Leveling
-anycubic_mega_zero_btt_bed_bl           |   SKR mini E3/MZ, Heated Bed, Automatic bed leveling, BLTouch is connected to PROBE port
-anycubic_mega_zero_btt_bed_bl_zmin      |   SKR mini E3/MZ, Heated Bed, Automatic bed leveling, BLTouch is connected to PROBE port and Z min stop
-
+### Common settings
+ - Full set of LCD menus
+ - Additional flash space allowed to enable more features:
+   - Advanced pause function (including park head function)
+   - Filament load/unload
+   - NeoPixel support (max 16 leds)
+   - Tramming assist
+   - PID tuning menus
+   - Power failure Detect with BTT UPS module
+   - Controlling state of PSU with BTT Relay Module V1.2
+   - BTT Smart Filament Sensor supported (disabled by default)
+ - Possible support for dual extrusion:
+   - `2e`: 2 independent nozzles / heaters / temperature sensors
+   - `2to1`: single nozzle / heater / temperature sensor. Non-mixing, only one filament at a time.
+   - `2mix`: single nozzle / heater / temperature sensor. Mixing hotend, multiple filaments mixed in the hot zone.
