@@ -4,6 +4,7 @@
 
   - Anycubic Mega Zero
   - Anycubic Mega Zero V2.0
+  - Anycubic Mega SE (limited, almost untested)
 
 ## Supported Hardware
   - Stock Anycubic Mega Zero motherboard (Melzi clone, ATmega1284p based)
