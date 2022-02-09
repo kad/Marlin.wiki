@@ -10,6 +10,7 @@
   - BigTreeTech SKR mini MZ V1.0
   - BigTreeTech SKR mini E3 V2.0
   - BigTreeTech SKR E3 Turbo
+  - BigTreeTech SKR mini E3 V3.0
 
 ## Supported features
   - Manual and automatic bed leveling
