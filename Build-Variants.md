@@ -13,6 +13,7 @@ Build Variant | Binary Filename | Comments
 ------------- | --------------- | --------
 anycubic_mega_zero | amz | Anycubic Mega Zero V1, 12V power supply
 anycubic_mega_zero2 | amz2 | Anycubic Mega Zero V2, 24V power supply, heated bed
+anycubic_mega_se | amse | Anycubic Mega SE (in development), 24V power supply, heated bed
 
 
 ## Boards
